@@ -1,93 +1,252 @@
-# EasyGás Docs
+# **🔗 EasyGas - Links Principais**
 
+[🌐 EasyGas - Repository](https://docagenda.up.railway.app/) 
 
+📖 Documentação - Wiki
 
-## Getting started
+[🎨 Prototipação - Figma](https://www.figma.com/design/xQJxy8UNjnzo3MdDd0iKtb/EasyGas---App-Web-Gest%C3%A3o-de-G%C3%A1s?node-id=35-755&t=p04QVd8Eq6FgNgVV-1)
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+## 👨🏽‍💻 **Discentes**
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+- Luis Felipe Quineper Junior
+- Guilherme da Rosa Silva/
 
-## Add your files
+### Visão Geral do Projeto
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+O EasyGas é um sistema web e móvel projetado para distribuidoras de gás, com um aplicativo móvel para clientes finais realizarem compras online e um painel administrativo web para gestão de pedidos, finanças, estoque, clientes e cadastros. O foco inicial é em um MVP simplificado, com pagamento offline e catálogo básico.
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/senac-projetos-de-desenvolvimento/2025-guilherme-silva-e-luis-felipe-quinepe/easygas-docs.git
-git branch -M main
-git push -uf origin main
-```
+### Objetivos do Projeto
 
-## Integrate with your tools
+- Prover uma experiência de compra simples e eficiente para clientes via aplicativo móvel.
+- Oferecer ferramentas robustas para administração e monitoramento do processo de distribuição.
+- Assegurar a precisão e atualização das operações através de um sistema de gestão integrado.
 
-- [ ] [Set up project integrations](https://gitlab.com/senac-projetos-de-desenvolvimento/2025-guilherme-silva-e-luis-felipe-quinepe/easygas-docs/-/settings/integrations)
+### Escopo do Projeto
 
-## Collaborate with your team
+**Incluído:**
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+- Desenvolvimento de um aplicativo móvel para clientes, com login, pedido como “visitante”, catálogo, carrinho e checkout
+- Painel administrativo web para gestão de pedidos, controle financeiro, estoque, clientes e entregadores.
+- Funcionalidades como atualização de status de pedidos, relatórios financeiros e alertas de estoque baixo.
 
-## Test and Deploy
+### Requisitos Detalhados
 
-Use the built-in continuous integration in GitLab.
+Os requisitos são divididos em duas áreas principais: a experiência do cliente (app web) e a gestão administrativa (painel web).
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+### Requisitos do Aplicativo Web do Cliente
 
-***
+1. **Catálogo de Produtos:**
+    - Exibir produtos disponíveis, incluindo tipo de gás, tamanho em kg e preço.
+    - Permitir filtragem ou busca por tipo ou preço.
+    - Garantir que apenas itens em estoque sejam exibidos.
+2. **Carrinho de Compras:**
+    - Clientes podem adicionar produtos variados e ajustar quantidades.
+    - * Verificar se o cliente tem ou não o galão para a troca de um com o refil completo, pois caso não tenha o galão, o valor é outro * (entender como adicionar esse fluxo no checkout)
+    - Calcular custo total, sem incluir taxas de pagamento online.
+    - Permitir remoção de itens antes do checkout.
+3. **Processo de Checkout:**
+    - Oferecer opção de cadastro (nome, e-mail, endereço, método de pagamento), login ou compra como convidado (sempre inserindo todos os dados manualmente) .
+    - Coletar método de pagamento (sem processamento online).
+    - Validar informações e processar o pedido, enviando confirmação por e-mail/whatsapp.
 
-# Editing this README
+### Requisitos do Painel Administrativo
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+1. **Gestão de Pedidos:**
+    - Listar todos os pedidos, com opção de filtrar por data, status, cliente, etc.
+    - Atualizar status (pendente, processando, enviado, entregue) e atribuir a pessoal de entrega.
+    - Possibilidade de cancelar pedidos dentro de um prazo definido.
+2. **Controle Financeiro:**
+    - Rastrear receitas de vendas e despesas (ex.: custos de entrega).
+    - Gerar relatórios financeiros, como vendas diárias, semanais ou mensais, e lucro/prejuízo.
+    - Integrar com sistemas contábeis, se necessário.
+3. **Gestão de Estoque:**
+    - Monitorar níveis de estoque para cada produto (tipo e tamanho).
+    - Configurar alertas para estoque baixo (ex.: menos de 10 unidades).
+    - Registrar pedidos de reposição e atualizar estoque ao receber novos itens.
+4. **Gestão de Clientes:**
+    - Visualizar e editar perfis de clientes (nome, contato, histórico de compras).
+    - Lidar com consultas ou reclamações via sistema, registrando interações.
+5. **Gestão de Usuários:**
+    - Criar e gerenciar contas para administradores e colaboradores.
+    - Definir papéis e permissões (ex.: admin tem acesso total, colaborador só visualiza pedidos).
 
-## Suggestions for a good README
+## Monetização
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+O projeto será monetizado oferecendo diferentes planos de assinatura, com funcionalidades específicas de acordo com o plano selecionado. A proposta é ter pelo menos quatro planos de assinatura diferentes:
 
-## Name
-Choose a self-explaining name for your project.
+- **Plano Mensal**:
+    - Permite que a distribuidora tenha um site exclusivo para encaminhar através de mídias sociais e aplicativos de mensagens
+    - Disponibiliza uma área de gestão e administração das vendas e entregas, possibilitando um melhor controle da operação
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## Personas
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+### Ciclano
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- **Idade:**
+- **Ocupação:**
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+### Beltrano
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+- **Idade:**
+- **Ocupação:**
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## Regras de Negócio
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+1. **Disponibilidade de Produto:**
+    - O sistema verifica estoque antes de permitir a compra; itens sem estoque não aparecem no catálogo.
+    - Se o estoque for insuficiente durante o checkout, o cliente é notificado e pode ajustar a quantidade.
+2. **Processamento de Pagamento:**
+    - Cliente seleciona método de pagamento (ex.: dinheiro, cartão), registrado no sistema.
+    - Entrega e coleta de pagamento são responsabilidades do entregador, com atualização do status no painel.
+3. **Gestão de Status de Pedido:**
+    - Pedidos passam por estágios: pendente (aguardando entrega), processando (em preparação), enviado (despachado), entregue (concluído).
+    - Administradores podem atualizar o status, e o sistema notifica o cliente via e-mail.
+4. **Reserva de Estoque:**
+    - Ao confirmar o pedido, o sistema reserva o estoque necessário para evitar vendas excessivas.
+    - Se o estoque for insuficiente, o pedido é bloqueado, e o cliente é informado.
+5. **Cadastro e Acesso de Cliente:**
+    - Clientes podem se registrar com e-mail e senha, salvando endereço e método de pagamento para futuras compras.
+    - Compras como convidado requerem detalhes na hora, com confirmação por e-mail para rastreamento.
+6. **Controle de Acesso:**
+    - Administradores têm acesso total a todas as funcionalidades.
+    - Colaboradores têm acesso limitado, configurável por papel (ex.: só visualizar pedidos, não editar).
+7. **Status de Pagamento:**
+    - O sistema registra o método de pagamento selecionado pelo cliente.
+    - Após a entrega, o entregador atualiza o status do pagamento (pendente, recebido, falhou), com opção de adicionar notas para falhas.
+8. **Opções de Entrega:**
+    - Oferecer entrega em domicílio, com custos variáveis por localização (a ser definido).
+    - Estimar tempo de entrega com base na área do cliente e agenda da distribuidora.
+9. **Cancelamento de Pedido:**
+    - Clientes podem cancelar pedidos pendentes dentro de um prazo (ex.: 24 horas antes da entrega).
+    - Após esse prazo, cancelamentos podem incorrer em taxas ou não ser permitidos.
+10. **Relatórios:**
+    - Gerar relatórios regulares de vendas, estoque e desempenho financeiro, personalizáveis por administrador.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+### Requisitos Funcionais
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+Os requisitos funcionais detalham as funcionalidades específicas que o sistema EasyGas deve oferecer para atender às necessidades dos clientes e administradores.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+### Aplicativo Web do Cliente
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+**RF01 - Visualizar Catálogo de Produtos**
 
-## License
-For open source projects, say how it is licensed.
+- O sistema deve exibir um catálogo simplificado com opções de gás (com ou sem casco), tamanho em kg e preço.
+- Apenas produtos com estoque disponível devem ser exibidos.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+**RF02 - Adicionar Produtos ao Carrinho**
+
+- O cliente deve poder selecionar produtos, especificar a quantidade e adicioná-los ao carrinho.
+- O sistema deve calcular o custo total com base na quantidade e preço unitário.
+
+**RF03 - Realizar Checkout**
+
+- O cliente deve fornecer nome, endereço de entrega e método de pagamento (ex.: dinheiro, cartão) no checkout.
+- O sistema deve permitir checkout como visitante ou usuário registrado.
+- Após confirmação, o sistema deve gerar um número de pedido e enviar um e-mail de confirmação.
+
+**RF04 - Criar Conta de Usuário**
+
+- O cliente deve poder criar uma conta com e-mail, senha, nome, endereço e método de pagamento padrão.
+- Dados salvos devem ser reutilizados em pedidos futuros.
+
+**RF04.1 - Realizar Login** 
+
+- O cliente deve realizar o login no app com os dados previamente cadastrados
+- O cliente visitante deve rastrear o pedido usando o número do pedido e e-mail.
+
+**RF04.2 - Realizar pedido como ‘Visitante’**
+
+- O cliente deve inserir todos os dados manualmente(Nome, email, telefone, endereço, cpf e etc…)
+- O cliente visitante deve rastrear o pedido usando o número do pedido e e-mail.
+
+**RF05 - Rastrear Pedido**
+
+- O cliente registrado deve visualizar o histórico e status atual dos pedidos na conta.
+- O cliente visitante deve rastrear o pedido usando o número do pedido e e-mail.
+
+### Painel Administrativo Web
+
+**RF06 - Gerenciar Pedidos**
+
+- O sistema deve listar todos os pedidos, permitindo filtragem por data, status ou cliente.
+- Administradores devem atualizar o status do pedido (pendente, processando, enviado, entregue).
+- Deve ser possível atribuir pedidos a entregadores.
+
+**RF07 - Controlar Estoque**
+
+- O sistema deve exibir o nível de estoque por produto (tipo, tamanho).
+- Administradores devem registrar entrada de novos itens e atualizar o estoque.
+- O sistema deve reservar estoque ao confirmar pedidos.
+
+**RF08 - Gerenciar Clientes**
+
+- O sistema deve listar clientes registrados, exibindo nome, e-mail, endereço e histórico de pedidos.
+- Administradores devem poder editar informações de clientes.
+
+**RF09 - Controlar Finanças**
+
+- O sistema deve registrar receitas de vendas e despesas (ex.: custos de entrega).
+- Administradores devem atualizar o status de pagamento (pendente, recebido, falhou) após entrega.
+- O sistema deve gerar relatórios financeiros (vendas diárias, semanais, mensais).
+
+**RF10 - Gerenciar Usuários Administrativos**
+
+- O sistema deve permitir criação de contas para administradores e colaboradores.
+- Administradores devem definir papéis e permissões (ex.: acesso total, apenas visualização).
+
+**RF11 - Enviar Notificações**
+
+- O sistema deve enviar e-mails ao cliente ao confirmar o pedido e ao atualizar o status (ex.: enviado, entregue).
+
+---
+
+### Requisitos Não Funcionais
+
+Os requisitos não funcionais definem as qualidades e restrições do sistema, como desempenho, segurança e usabilidade, garantindo que ele atenda às expectativas de operação.
+
+### Desempenho
+
+1. **RNF01 - Tempo de Resposta**
+    - O aplicativo móvel e o painel web devem responder a ações do usuário (ex.: carregar catálogo, confirmar pedido) em até 2 segundos em condições normais de rede.
+2. **RNF02 - Capacidade de Usuários**
+    - O sistema deve suportar até 100 usuários simultâneos (clientes e administradores) sem degradação significativa no desempenho.
+3. **RNF03 - Atualização de Estoque**
+    - O estoque deve ser atualizado em tempo real ao confirmar pedidos, com latência máxima de 1 segundo.
+
+### Usabilidade
+
+1. **RNF04 - Interface Intuitiva**
+    - O aplicativo móvel deve ter uma interface simples, permitindo que clientes concluam um pedido em até 5 cliques/telas.
+    - O painel web deve ser claro, com acesso às funções principais em até 2 cliques.
+2. **RNF05 - Compatibilidade**
+    - O aplicativo deve ser compatível com Android (versão 9.0 ou superior) e iOS (versão 13 ou superior), cobrindo 90% dos dispositivos móveis atuais.
+
+### Segurança
+
+1. **RNF06 - Proteção de Dados**
+    - Dados sensíveis (nome, endereço, e-mail) devem ser criptografados no banco de dados PostgreSQL (usando Neon).
+    - O acesso ao painel administrativo deve exigir autenticação com senha forte (mínimo de 8 caracteres, com letras e números).
+2. **RNF07 - Controle de Acesso**
+    - O sistema deve restringir funcionalidades com base em papéis (ex.: colaboradores não podem editar estoque ou finanças).
+
+### Confiabilidade
+
+1. **RNF08 - Disponibilidade**
+    - O sistema deve estar disponível 99% do tempo, exceto por manutenções programadas, garantindo acesso contínuo para clientes e administradores.
+2. **RNF09 - Recuperação de Falhas**
+    - Em caso de falha (ex.: queda do servidor), o sistema deve restaurar o estado anterior dos pedidos e estoque sem perda de dados.
+
+### Escalabilidade
+
+1. **RNF10 - Hospedagem na Nuvem**
+    - O sistema deve ser hospedado no Vercel e Neon, permitindo escalabilidade horizontal para suportar crescimento futuro
+
+### Portabilidade
+
+1. **RNF12 - Banco de Dados**
+    - O sistema deve usar PostgreSQL como banco principal, garantindo compatibilidade com outras plataformas de hospedagem no futuro.
+
+### Restrições
+
+1. **RNF13 - Pagamento Offline**
+    - O sistema não deve processar pagamentos online, limitando-se a registrar o método escolhido pelo cliente para acerto offline.a
