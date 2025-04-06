@@ -5,6 +5,7 @@
 📖 Documentação - Wiki
 
 [🎨 Prototipação - Figma](https://www.figma.com/design/xQJxy8UNjnzo3MdDd0iKtb/EasyGas---App-Web-Gest%C3%A3o-de-G%C3%A1s?node-id=35-755&t=p04QVd8Eq6FgNgVV-1)
+
 [Board de tarefas - Trello](https://trello.com/invite/b/67e1eaaa72abff16f3c97c3e/ATTIffe0c93bacddaa53534e49d04229f4c0D5388857/meu-quadro-do-trello)
 ## 👨🏽‍💻 **Discentes**
 
