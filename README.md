@@ -6,8 +6,8 @@
 
 [🎨 Prototipação - Figma](https://www.figma.com/design/xQJxy8UNjnzo3MdDd0iKtb/EasyGas---App-Web-Gest%C3%A3o-de-G%C3%A1s?node-id=35-755&t=p04QVd8Eq6FgNgVV-1)
 
-[Board de tarefas - Trello](https://trello.com/invite/b/67e1eaaa72abff16f3c97c3e/ATTIffe0c93bacddaa53534e49d04229f4c0D5388857/meu-quadro-do-trello)
-## 👨🏽‍💻 **Discentes**
+[👨🏽‍💻 Board de tarefas - Trello](https://trello.com/invite/b/67e1eaaa72abff16f3c97c3e/ATTIffe0c93bacddaa53534e49d04229f4c0D5388857/meu-quadro-do-trello)
+## 👨🏽 **Discentes**
 
 - Luis Felipe Quineper Junior
 - Guilherme da Rosa Silva/
@@ -241,6 +241,8 @@ Os requisitos não funcionais definem as qualidades e restrições do sistema, c
 
 1. **RNF10 - Hospedagem na Nuvem**
     - O sistema deve ser hospedado no Vercel e Neon, permitindo escalabilidade horizontal para suportar crescimento futuro
+2. **RNF11 - Suporte a Múltiplos Endpoints**
+    - O sistema deve gerenciar endpoints personalizados para cada distribuidora, escalando recursos (banco, API) conforme o número de distribuidoras aumenta.
 
 ### Portabilidade
 
