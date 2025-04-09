@@ -79,17 +79,53 @@ O projeto será monetizado oferecendo diferentes planos de assinatura, com funci
     - Permite que a distribuidora tenha um site exclusivo para encaminhar através de mídias sociais e aplicativos de mensagens
     - Disponibiliza uma área de gestão e administração das vendas e entregas, possibilitando um melhor controle da operação
 
-## Personas
+# Personas
 
-### Ciclano
+## Persona 1: Cliente Final
 
-- **Idade:**
-- **Ocupação:**
+- **Nome:** Ana Souza
+- **Idade:** 32 anos
+- **Ocupação:** Profissional de Marketing Digital
 
-### Beltrano
+**Perfil:**
+Ana é uma profissional moderna e conectada, que prefere realizar suas compras de forma rápida e prática, sem precisar sair de casa. Ela mora em um apartamento na cidade e tem uma rotina bastante ocupada com seu trabalho remoto. Para ela, a conveniência e o tempo são fundamentais. Prefere usar seu smartphone para resolver tudo, desde compras até pagamentos. Ana já tem o hábito de comprar produtos e serviços online e gosta de soluções que simplifiquem sua vida.
 
-- **Idade:**
-- **Ocupação:**
+**Objetivos:**
+
+- Realizar a compra de gás de forma simples, rápida e sem complicação.
+- Garantir que a entrega do gás chegue no prazo e de forma segura.
+- Monitorar o status do pedido e ser notificada com clareza sobre o andamento da entrega.
+- Preferir opções de pagamento offline, como dinheiro ou cartão na entrega, pois não tem o hábito de pagar online.
+
+**Desafios:**
+
+- Tem pouco tempo para gastar com processos complicados ou demorar em sites e apps.
+- Busca sempre preços acessíveis, mas não abre mão de um bom atendimento e entrega rápida.
+- Algumas vezes se esquece de realizar pedidos de gás e fica sem estoque, necessitando de soluções rápidas e eficientes para reposição.
+
+---
+
+## Persona 2: Administrador do Sistema
+
+- **Nome:** João Pereira
+- **Idade:** 45 anos
+- **Ocupação:** Gerente de Operações de uma distribuidora de gás
+
+**Perfil:**
+João é um gerente responsável pela coordenação da operação de uma distribuidora de gás de médio porte. Ele é bastante experiente em gestão e está sempre em busca de novas ferramentas para otimizar as operações. Sua rotina envolve supervisão de equipes, acompanhamento de pedidos e controle de estoque. João não é muito técnico, mas tem um bom conhecimento de ferramentas administrativas e financeiras. Ele usa principalmente um computador para gerenciar tudo no painel administrativo.
+
+**Objetivos:**
+
+- Gerenciar o fluxo de pedidos de forma eficiente, mantendo o controle sobre o estoque e entregas.
+- Garantir que os relatórios financeiros e de vendas estejam atualizados e de fácil acesso.
+- Atribuir tarefas para entregadores e colaboradores de maneira eficaz.
+- Acompanhar o status dos pedidos e atualizar as informações sempre que necessário, assegurando que os clientes estejam satisfeitos com a entrega.
+
+**Desafios:**
+
+- Gerenciar múltiplos pedidos ao mesmo tempo, o que pode ser desafiador quando o volume de vendas aumenta.
+- Lidar com problemas de estoque e reposição, garantindo que os produtos estejam sempre disponíveis.
+- Acompanhar o status financeiro da distribuidora e gerar relatórios precisos para tomada de decisões.
 
 ## Regras de Negócio
 
