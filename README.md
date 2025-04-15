@@ -10,7 +10,7 @@
 ## 👨🏽 **Discentes**
 
 - Luis Felipe Quineper Junior
-- Guilherme da Rosa Silva/
+- Guilherme da Rosa Silva
 
 ### Visão Geral do Projeto
 
@@ -21,12 +21,13 @@ O EasyGas é um sistema web e móvel projetado para distribuidoras de gás, com 
 - Prover uma experiência de compra simples e eficiente para clientes via aplicativo móvel.
 - Oferecer ferramentas robustas para administração e monitoramento do processo de distribuição.
 - Assegurar a precisão e atualização das operações através de um sistema de gestão integrado.
+- Trazer para a distribuidora uma experiência completa e intuitiva para acelerar as suas vendas Online
 
 ### Escopo do Projeto
 
 **Incluído:**
 
-- Desenvolvimento de um aplicativo móvel para clientes, com login, pedido como “visitante”, catálogo, carrinho e checkout
+- Desenvolvimento de um aplicativo móvel para clientes, com login, pedido sem cadastro, catálogo, carrinho e checkout
 - Painel administrativo web para gestão de pedidos, controle financeiro, estoque, clientes e entregadores.
 - Funcionalidades como atualização de status de pedidos, relatórios financeiros e alertas de estoque baixo.
 
