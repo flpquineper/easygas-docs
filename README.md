@@ -7,6 +7,8 @@
 [🎨 Prototipação - Figma](https://www.figma.com/design/xQJxy8UNjnzo3MdDd0iKtb/EasyGas---App-Web-Gest%C3%A3o-de-G%C3%A1s?node-id=35-755&t=p04QVd8Eq6FgNgVV-1)
 
 [👨🏽‍💻 Board de tarefas - Trello](https://trello.com/invite/b/67e1eaaa72abff16f3c97c3e/ATTIffe0c93bacddaa53534e49d04229f4c0D5388857/meu-quadro-do-trello)
+
+[Diagrama de casos de uso - LucidChart](https://lucid.app/lucidchart/fdbef950-3665-4f5b-9008-c12a6ee872d3/edit?viewport_loc=-1614%2C-420%2C2157%2C960%2C0_0&invitationId=inv_201c76fc-35ef-49b2-96c8-1e14180b27e2)
 ## 👨🏽 **Discentes**
 
 - Luis Felipe Quineper Junior
