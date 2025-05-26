@@ -291,4 +291,18 @@ Os requisitos não funcionais definem as qualidades e restrições do sistema, c
 ### Restrições
 
 1. **RNF13 - Pagamento Offline**
-    - O sistema não deve processar pagamentos online, limitando-se a registrar o método escolhido pelo cliente para acerto offline.a
+    - O sistema não deve processar pagamentos online, limitando-se a registrar o método escolhido pelo cliente para acerto offline
+
+
+
+### Estado da Arte
+
+O presente trabalho propõe o desenvolvimento de uma plataforma digital para gestão de pedidos e entregas de gás, integrando perfis distintos de usuários — clientes, entregadores e administradores. Diante disso, é fundamental compreender o estado atual das soluções tecnológicas já existentes nesse setor e identificar os principais avanços, limitações e oportunidades de inovação.
+
+Atualmente, o mercado de delivery e logística urbana passou por uma transformação significativa impulsionada por tecnologias web e mobile. Aplicativos como iFood, Rappi e Uber Eats consolidaram-se como líderes em entregas de refeições, mas modelos semelhantes vêm sendo adaptados para outros segmentos, como supermercados, farmácias e, mais recentemente, gás de cozinha. Plataformas como Zé Delivery (de bebidas) e Preço do Gás (comparador de preços de botijões) ilustram esse movimento de nicho, oferecendo soluções geolocalizadas, rastreamento de pedidos e integração com meios de pagamento.
+
+No entanto, embora existam iniciativas focadas na venda e entrega de gás, grande parte dessas soluções apresenta limitações importantes: ausência de painéis administrativos robustos, dificuldade de escalabilidade para múltiplas distribuidoras, ou falta de controle logístico para entregadores. Além disso, muitos aplicativos priorizam o consumidor final e negligenciam as necessidades operacionais do negócio — como controle de estoque, métodos de pagamento integrados, acompanhamento de status de pedidos e cadastro de entregadores.
+
+A literatura técnica destaca ainda a importância da usabilidade, da segurança de dados e da interoperabilidade entre plataformas no desenvolvimento de sistemas web e mobile modernos. Ferramentas como Next.js, Prisma ORM, JWT para autenticação e bancos de dados relacionais com tipagem segura (ex: PostgreSQL) são amplamente empregadas para garantir escalabilidade e confiabilidade das aplicações.
+
+Assim, esta proposta busca preencher uma lacuna real do setor ao desenvolver uma solução personalizada, segura, escalável e centrada nos diferentes perfis de usuários. Ao unir funcionalidades administrativas, operacionais e de usabilidade, o projeto contribui não apenas com a modernização do segmento de gás, mas também com a consolidação de boas práticas no desenvolvimento de plataformas multiplataforma.
