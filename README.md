@@ -194,15 +194,13 @@ Os requisitos funcionais detalham as funcionalidades específicas que o sistema 
 - O cliente deve realizar o login no app com os dados previamente cadastrados
 - O cliente visitante deve rastrear o pedido usando o número do pedido e e-mail.
 
-**RF04.2 - Realizar pedido como ‘Visitante’**
-
-- O cliente deve inserir todos os dados manualmente(Nome, email, telefone, endereço, cpf e etc…)
-- O cliente visitante deve rastrear o pedido usando o número do pedido e e-mail.
-
 **RF05 - Rastrear Pedido**
 
 - O cliente registrado deve visualizar o histórico e status atual dos pedidos na conta.
 - O cliente visitante deve rastrear o pedido usando o número do pedido e e-mail.
+
+**RF06 - Visualizar perfil
+- O cliente registrado deve ter a possibilidade de visualizar seu perfil com os dados cadastrados
 
 ### Painel Administrativo Web
 
@@ -250,37 +248,35 @@ Os requisitos não funcionais definem as qualidades e restrições do sistema, c
     - O aplicativo móvel e o painel web devem responder a ações do usuário (ex.: carregar catálogo, confirmar pedido) em até 2 segundos em condições normais de rede.
 2. **RNF02 - Capacidade de Usuários**
     - O sistema deve suportar até 100 usuários simultâneos (clientes e administradores) sem degradação significativa no desempenho.
-3. **RNF03 - Atualização de Estoque**
-    - O estoque deve ser atualizado em tempo real ao confirmar pedidos, com latência máxima de 1 segundo.
 
 ### Usabilidade
 
-1. **RNF04 - Interface Intuitiva**
+1. **RNF03 - Interface Intuitiva**
     - O aplicativo móvel deve ter uma interface simples, permitindo que clientes concluam um pedido em até 5 cliques/telas.
     - O painel web deve ser claro, com acesso às funções principais em até 2 cliques.
-2. **RNF05 - Compatibilidade**
+2. **RNF04 - Compatibilidade**
     - O aplicativo deve ser compatível com Android (versão 9.0 ou superior) e iOS (versão 13 ou superior), cobrindo 90% dos dispositivos móveis atuais.
 
 ### Segurança
 
-1. **RNF06 - Proteção de Dados**
+1. **RNF05 - Proteção de Dados**
     - Dados sensíveis (nome, endereço, e-mail) devem ser criptografados no banco de dados PostgreSQL (usando Neon).
     - O acesso ao painel administrativo deve exigir autenticação com senha forte (mínimo de 8 caracteres, com letras e números).
-2. **RNF07 - Controle de Acesso**
+2. **RNF06 - Controle de Acesso**
     - O sistema deve restringir funcionalidades com base em papéis (ex.: colaboradores não podem editar estoque ou finanças).
 
 ### Confiabilidade
 
-1. **RNF08 - Disponibilidade**
+1. **RNF07 - Disponibilidade**
     - O sistema deve estar disponível 99% do tempo, exceto por manutenções programadas, garantindo acesso contínuo para clientes e administradores.
-2. **RNF09 - Recuperação de Falhas**
+2. **RNF08 - Recuperação de Falhas**
     - Em caso de falha (ex.: queda do servidor), o sistema deve restaurar o estado anterior dos pedidos e estoque sem perda de dados.
 
 ### Escalabilidade
 
-1. **RNF10 - Hospedagem na Nuvem**
+1. **RNF09 - Hospedagem na Nuvem**
     - O sistema deve ser hospedado no Vercel e Neon, permitindo escalabilidade horizontal para suportar crescimento futuro
-2. **RNF11 - Suporte a Múltiplos Endpoints**
+2. **RNF10 - Suporte a Múltiplos Endpoints**
     - O sistema deve gerenciar endpoints personalizados para cada distribuidora, escalando recursos (banco, API) conforme o número de distribuidoras aumenta.
 
 ### Portabilidade
